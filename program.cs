@@ -1,33 +1,3 @@
-
-using System;
-
-public class Auto
-{
-   public Auto()//Constructor
-   {
-       
-   }
-   public void Encender()
-   {
-       
-   }
-}
-public class Motor
-{
-    public string Tipo {get; set;}
-
-    public void Arrancar()=> Console.WriteLine("Motor encendido");
-   
-}
-class Program
-{
-    static void Main()
-    {
-        
-       
-    }
-}
-MELISSA LOPEZ DE JESUS, 1 min
 using System;
 class Personaje 
 {
